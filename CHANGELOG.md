@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/jp2195/pyre/compare/v1.7.0...v1.7.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update module charm.land/lipgloss/v2 to v2.1.1 ([#91](https://github.com/jp2195/pyre/issues/91)) ([ac4c6ee](https://github.com/jp2195/pyre/commit/ac4c6eea6006a7659a941a56c3e77bbd9864b23a))
+
 ## [1.7.0](https://github.com/jp2195/pyre/compare/v1.6.0...v1.7.0) (2026-11-27)
 
 
